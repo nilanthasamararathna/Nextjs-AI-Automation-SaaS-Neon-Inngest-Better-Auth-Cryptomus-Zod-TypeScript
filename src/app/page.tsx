@@ -1,13 +1,15 @@
-import Header from '@/components/header'
-import HeroSection from '@/modules/hero'
+import Header from "@/components/header";
+import HowItWorksSection from "@/modules/howitworks";
+import HeroSection from "@/modules/hero";
 
 const Page = () => {
   return (
-    <div className='min-h-screen bg-background text-foreground'>
-      <Header/>
-      <HeroSection/>
+    <div className="bg-background text-foreground min-h-screen">
+      <Header />
+      <HeroSection />
+      <HowItWorksSection />
     </div>
-  )
-}
+  );
+};
 
-export default Page
+export default Page;

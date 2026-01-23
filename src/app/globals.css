@@ -1,6 +1,6 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
-@import 'tw-animate-css';
+@import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -480,18 +480,18 @@
 
   /* Input autofill styling - more specific targeting */
 
-  input[type='text']:-webkit-autofill,
-  input[type='email']:-webkit-autofill,
-  input[type='password']:-webkit-autofill,
-  input[type='text']:-webkit-autofill:hover,
-  input[type='email']:-webkit-autofill:hover,
-  input[type='password']:-webkit-autofill:hover,
-  input[type='text']:-webkit-autofill:focus,
-  input[type='email']:-webkit-autofill:focus,
-  input[type='password']:-webkit-autofill:focus,
-  input[type='text']:-webkit-autofill:active,
-  input[type='email']:-webkit-autofill:active,
-  input[type='password']:-webkit-autofill:active {
+  input[type="text"]:-webkit-autofill,
+  input[type="email"]:-webkit-autofill,
+  input[type="password"]:-webkit-autofill,
+  input[type="text"]:-webkit-autofill:hover,
+  input[type="email"]:-webkit-autofill:hover,
+  input[type="password"]:-webkit-autofill:hover,
+  input[type="text"]:-webkit-autofill:focus,
+  input[type="email"]:-webkit-autofill:focus,
+  input[type="password"]:-webkit-autofill:focus,
+  input[type="text"]:-webkit-autofill:active,
+  input[type="email"]:-webkit-autofill:active,
+  input[type="password"]:-webkit-autofill:active {
     -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
 
     -webkit-text-fill-color: hsl(var(--foreground)) !important;
@@ -516,7 +516,7 @@
 
   /* Checkbox styling - transparent background */
 
-  input[type='checkbox'] {
+  input[type="checkbox"] {
     background-color: transparent !important;
 
     -webkit-appearance: none !important;
@@ -536,11 +536,11 @@
     position: relative !important;
   }
 
-  input[type='checkbox']:checked {
+  input[type="checkbox"]:checked {
     background-color: hsl(var(--primary)) !important;
   }
 
-  input[type='checkbox']:focus {
+  input[type="checkbox"]:focus {
     background-color: transparent !important;
 
     outline: 2px solid hsl(var(--primary)) !important;
@@ -550,24 +550,24 @@
 }
 
 .animation-pulse {
-    box-shadow: 0 0 0 10px rgba(22, 36, 183, 0.3);
-    /* transform: scale(0.8); */
-    animation: pulse 2s infinite;
+  box-shadow: 0 0 0 10px rgba(22, 36, 183, 0.3);
+  /* transform: scale(0.8); */
+  animation: pulse 2s infinite;
 }
 
 @keyframes pulse {
-    0% {
-        transform: scale(0.8);
-        box-shadow: 0 0 0 0 rgb(219, 221, 140);
-    }
+  0% {
+    transform: scale(0.8);
+    box-shadow: 0 0 0 0 rgb(219, 221, 140);
+  }
 
-    70% {
-        transform: scale(1);
-        box-shadow: 0 0 0 60px rgba(141, 225, 31, 1);
-    }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 60px rgba(141, 225, 31, 1);
+  }
 
-    100% {
-        transform: scale(0.8);
-        box-shadow: 0 0 0 60px rgba(141, 225, 31, 1);
-    }
+  100% {
+    transform: scale(0.8);
+    box-shadow: 0 0 0 60px rgba(141, 225, 31, 1);
+  }
 }
